@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>madebyallanbahr, jogos em teste</title>
+<meta name="description" content="Experimente a Oficina do Noel no navegador, grátis e sem conta.">
+<meta name="theme-color" content="#262c6e">
+<link rel="preload" href="jersey15.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face { font-family: Jersey; src: url(jersey15.ttf); font-display: swap; }
+:root {
+  --noite: #262c6e; --verde: #176260; --verde-escuro: #0f4549; --vermelho: #c9252d; --vinho: #921c29;
+  --papel: #fff1ce; --tinta: #241634; --neve: #f2f4f8; --sombra: #c4d4ea;
+}
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--noite); color: var(--tinta); font: 24px/1.25 Jersey, sans-serif; }
+a { color: inherit; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 4px solid #ffbc2e; outline-offset: 3px; }
+
+.loja { max-width: 1120px; margin: 0 auto; padding: 28px 24px 0; }
+.placa { background: var(--verde); border: 5px solid var(--tinta); border-bottom: 0; color: var(--papel);
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 28px; padding: 14px 32px 18px; }
+.placa h1 { font-weight: 400; font-size: clamp(42px, 7vw, 76px); line-height: 1; }
+.toldo { display: block; width: calc(100% + 32px); margin: 0 -16px -26px; height: 84px; position: relative; z-index: 2; }
+.fachada { background: var(--verde-escuro); border: 5px solid var(--tinta); border-top: 0;
+  display: grid; grid-template-columns: 1fr minmax(0, 540px); gap: 40px; padding: 62px 40px 40px; align-items: center; }
+
+.texto { color: var(--papel); }
+.texto h2 { font-weight: 400; font-size: clamp(52px, 6.4vw, 84px); line-height: .88; text-wrap: balance; margin-bottom: 20px; }
+.texto p { max-width: 34ch; }
+.acao { display: inline-block; margin: 26px 0 12px; padding: 12px 30px 16px; background: var(--vermelho); color: #fff6e6;
+  border: 5px solid var(--tinta); box-shadow: inset 0 -7px var(--vinho); font-size: 36px; line-height: 1; text-decoration: none; }
+.acao:hover { background: #dc343a; }
+.acao:active { box-shadow: inset 0 7px var(--vinho); padding: 16px 30px 12px; }
+.aviso { margin-top: 26px; padding-top: 18px; border-top: 4px solid var(--verde); }
+
+.vidro { position: relative; aspect-ratio: 3 / 4; border: 5px solid var(--tinta); outline: 9px solid #7e4a30; box-shadow: 0 0 0 14px var(--tinta); background: #9caae4; }
+.vidro img, .vidro iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+.cenas { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+.cenas button { flex: 1 0 auto; min-height: 48px; padding: 4px 12px 8px; background: var(--papel); border: 4px solid var(--tinta); }
+.cenas button[aria-pressed=true] { background: #ffbc2e; }
+.cheia { display: inline-block; margin-top: 28px; min-height: 48px; color: var(--papel); }
+[hidden] { display: none !important; }
+
+.rua { background: var(--neve); border-top: 5px solid var(--tinta); box-shadow: inset 0 18px var(--sombra); }
+.rua > div { max-width: 1120px; margin: 0 auto; padding: 62px 24px 72px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px 64px; }
+.rua h2 { grid-column: 1 / -1; font-weight: 400; font-size: 46px; line-height: 1; }
+.rua h3 { font-weight: 400; font-size: 32px; }
+.rua p { max-width: 46ch; }
+
+@media (max-width: 860px) {
+  .loja { padding: 0; }
+  .placa, .fachada { border-left: 0; border-right: 0; }
+  .placa { border-top: 0; padding: 12px 20px 14px; }
+  .toldo { width: 100%; margin: 0 0 -26px; }
+  .fachada { grid-template-columns: minmax(0, 1fr); gap: 36px; padding: 58px 24px 32px; }
+  .rua > div { grid-template-columns: 1fr; padding-top: 48px; }
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="loja">
+    <header class="placa"><h1>madebyallanbahr</h1><p>Jogos em teste</p></header>
+    <svg class="toldo" aria-hidden="true" shape-rendering="crispEdges">
+      <defs><pattern id="listra" width="112" height="84" patternUnits="userSpaceOnUse">
+        <path fill="#241634" d="M0 0H112V68H108V74H102V80H66V74H60V68H52V74H46V80H10V74H4V68H0Z"/>
+        <path fill="#c9252d" d="M0 5H56V64H50V70H44V75H12V70H6V64H0Z"/>
+        <path fill="#fff1ce" d="M56 5H112V64H106V70H100V75H68V70H62V64H56Z"/>
+        <path fill="#921c29" d="M0 44H56V49H0Z"/><path fill="#dec4a0" d="M56 44H112V49H56Z"/>
+      </pattern></defs>
+      <rect width="100%" height="84" fill="url(#listra)"/><rect width="5" height="68" fill="#241634"/><rect x="100%" width="5" height="68" transform="translate(-5)" fill="#241634"/>
+    </svg>
+
+    <!-- Uma fachada por jogo. Para outro jogo, repita este article. -->
+    <article class="fachada">
+      <div class="texto">
+        <h2>Oficina do Noel</h2>
+        <p>Junte madeira, monte brinquedos, feche o laço com o dedo e encha o trenó. São quatro mundos para abrir, e não dá para perder.</p>
+        <a class="acao" id="jogar" href="oficina/games/oficina-do-noel">Jogar agora</a>
+        <p>Grátis, sem conta e sem instalar.</p>
+        <p class="aviso">É um protótipo: a arte, o som e a dificuldade ainda mudam. Seu progresso fica guardado só neste aparelho.</p>
+      </div>
+      <div>
+        <div class="vidro" id="vidro"><img id="cena" src="img/vila.png" width="768" height="1024" alt="Vila do Noel"></div>
+        <div class="cenas" id="cenas" role="group" aria-label="Cenas do jogo">
+          <button data-cena="vila" data-alt="Pingo na Vila do Noel, ao lado do trenó" aria-pressed="true">Vila</button>
+          <button data-cena="lago" data-alt="Pingo patinando no lago congelado" aria-pressed="false">Lago</button>
+          <button data-cena="bosque" data-alt="Pingo no bosque de doces" aria-pressed="false">Bosque</button>
+          <button data-cena="cidade" data-alt="Pingo na praça da cidade" aria-pressed="false">Cidade</button>
+          <button data-cena="voo" data-alt="O trenó voando sobre as casas" aria-pressed="false">Voo</button>
+        </div>
+        <a class="cheia" id="cheia" href="oficina/games/oficina-do-noel" hidden>Abrir em tela cheia</a>
+      </div>
+    </article>
+  </div>
+
+  <section class="rua">
+    <div>
+      <h2>Para jogar no celular</h2>
+      <div><h3>Android</h3><p>O APK ainda está em preparação. Por enquanto, jogue pelo Chrome.</p></div>
+      <div><h3>iPhone</h3><p>Jogue pelo Safari. Para deixar o jogo na tela inicial, toque em Compartilhar e depois em Adicionar à Tela de Início.</p></div>
+    </div>
+  </section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+$('cenas').addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  $('cena').src = `img/${b.dataset.cena}.png`;
+  $('cena').alt = b.dataset.alt;
+  for (const other of $('cenas').children) other.setAttribute('aria-pressed', other === b);
+});
+// No computador o jogo abre atrás do vidro. No celular, em tela cheia.
+$('jogar').addEventListener('click', (e) => {
+  if (!matchMedia('(min-width: 861px)').matches || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault();
+  if ($('jogo')) return $('jogo').focus();
+  const frame = Object.assign(document.createElement('iframe'), { id: 'jogo', title: 'Oficina do Noel', src: $('jogar').href, allow: 'autoplay; fullscreen' });
+  $('vidro').append(frame);
+  $('cenas').hidden = true;
+  $('cheia').hidden = false;
+  frame.focus({ preventScroll: true });
+  $('vidro').scrollIntoView({ block: 'center' });
+});
+</script>
+</body>
+</html>
