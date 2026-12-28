@@ -49,6 +49,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .rua h2 { grid-column: 1 / -1; font-weight: 400; font-size: 46px; line-height: 1; }
 .rua h3 { font-weight: 400; font-size: 32px; }
 .rua p { max-width: 46ch; }
+.baixar { display: inline-block; margin-top: 18px; padding: 8px 20px 12px; background: var(--papel); border: 4px solid var(--tinta);
+  box-shadow: inset 0 -5px #dec4a0; font-size: 28px; line-height: 1; text-decoration: none; }
+.baixar:hover { background: #fff8e6; }
+.baixar:active { box-shadow: inset 0 5px #dec4a0; }
 
 @media (max-width: 860px) {
   .loja { padding: 0; }
@@ -100,7 +104,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
   <section class="rua">
     <div>
       <h2>Para jogar no celular</h2>
-      <div><h3>Android</h3><p>O APK ainda está em preparação. Por enquanto, jogue pelo Chrome.</p></div>
+      <div><h3>Android</h3><p>Funciona no Android 7 ou mais novo. Baixe o APK e abra o arquivo. O Android vai pedir para você permitir a instalação por esse navegador. Se preferir, jogue pelo Chrome.</p>
+        <a class="baixar" href="https://github.com/madebyallanbahr/vitrine/releases/download/oficina-1.0.0/oficina-do-noel.apk">Baixar APK (110 MB)</a></div>
       <div><h3>iPhone</h3><p>Jogue pelo Safari. Para deixar o jogo na tela inicial, toque em Compartilhar e depois em Adicionar à Tela de Início.</p></div>
     </div>
   </section>
