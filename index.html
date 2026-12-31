@@ -87,6 +87,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
         <p>Junte madeira, monte brinquedos, embrulhe cada presente e encha o trenó do Noel. São quatro mundos para abrir, três minijogos, e não dá para perder.</p>
         <a class="acao" id="jogar" href="oficina/games/oficina-do-noel">Jogar agora</a>
         <p>Grátis, sem conta e sem instalar.</p>
+        <p>Versão de <span id="versao">31/12/2026, 03:11</span></p>
         <p class="teclas">No computador, ande e voe com as setas ou arraste o mouse. Espaço faz a ação e Esc pausa.</p>
         <p class="aviso">É um protótipo: a arte, o som e a dificuldade ainda mudam. Seu progresso fica guardado só neste aparelho.</p>
       </div>
@@ -123,6 +124,9 @@ $('cenas').addEventListener('click', (e) => {
   $('cena').alt = b.dataset.alt;
   for (const other of $('cenas').children) other.setAttribute('aria-pressed', other === b);
 });
+// O navegador guarda a página do jogo por alguns minutos. Um endereço novo a
+// cada visita busca sempre a última versão.
+for (const id of ['jogar', 'cheia']) $(id).href += `?v=${Date.now()}`;
 // No computador o jogo abre atrás do vidro. No celular, em tela cheia.
 $('jogar').addEventListener('click', (e) => {
   if (!matchMedia('(min-width: 861px)').matches || e.ctrlKey || e.metaKey || e.shiftKey) return;

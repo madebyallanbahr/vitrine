@@ -13,5 +13,7 @@ rm -f "$out"/{index,orbita,_sitemap}.html
 printf '<!doctype html><meta http-equiv="refresh" content="0;url=games/oficina-do-noel">' >"$out/index.html"
 rm -rf "$here/oficina"
 cp -r "$out" "$here/oficina"
+# A data aparece na página, para saber qual versão está no ar.
+sed -i "s|<span id=\"versao\">[^<]*|<span id=\"versao\">$(date '+%d/%m/%Y, %H:%M')|" "$here/index.html"
 # O GitHub Pages esconde pastas que começam com _ sem este arquivo.
 touch "$here/.nojekyll"
