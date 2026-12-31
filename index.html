@@ -34,6 +34,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
   border: 5px solid var(--tinta); box-shadow: inset 0 -7px var(--vinho); font-size: 36px; line-height: 1; text-decoration: none; }
 .acao:hover { background: #dc343a; }
 .acao:active { box-shadow: inset 0 7px var(--vinho); padding: 16px 30px 12px; }
+.teclas { display: none; margin-top: 18px; }
+@media (hover: hover) and (pointer: fine) { .teclas { display: block; } }
 .aviso { margin-top: 26px; padding-top: 18px; border-top: 4px solid var(--verde); }
 
 .vidro { position: relative; aspect-ratio: 3 / 4; border: 5px solid var(--tinta); outline: 9px solid #7e4a30; box-shadow: 0 0 0 14px var(--tinta); background: #9caae4; }
@@ -85,6 +87,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
         <p>Junte madeira, monte brinquedos, feche o laço com o dedo e encha o trenó. São quatro mundos para abrir, e não dá para perder.</p>
         <a class="acao" id="jogar" href="oficina/games/oficina-do-noel">Jogar agora</a>
         <p>Grátis, sem conta e sem instalar.</p>
+        <p class="teclas">No computador, ande e voe com as setas ou arraste o mouse. Espaço faz a ação e Esc pausa.</p>
         <p class="aviso">É um protótipo: a arte, o som e a dificuldade ainda mudam. Seu progresso fica guardado só neste aparelho.</p>
       </div>
       <div>
