@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>madebyallanbahr, jogos em teste</title>
-<meta name="description" content="Experimente a Oficina do Noel no navegador, grátis e sem conta.">
+<meta name="description" content="Experimente Pingo's Workshop no navegador, grátis e sem conta.">
 <meta name="theme-color" content="#262c6e">
 <link rel="preload" href="jersey15.ttf" as="font" type="font/ttf" crossorigin>
 <style>
@@ -83,8 +83,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
     <!-- Uma fachada por jogo. Para outro jogo, repita este article. -->
     <article class="fachada">
       <div class="texto">
-        <h2>Oficina do Noel</h2>
-        <p>Junte madeira, monte brinquedos, feche o laço com o dedo e encha o trenó. São quatro mundos para abrir, e não dá para perder.</p>
+        <h2>Pingo's Workshop</h2>
+        <p>Junte madeira, monte brinquedos, embrulhe cada presente e encha o trenó do Noel. São quatro mundos para abrir, três minijogos, e não dá para perder.</p>
         <a class="acao" id="jogar" href="oficina/games/oficina-do-noel">Jogar agora</a>
         <p>Grátis, sem conta e sem instalar.</p>
         <p class="teclas">No computador, ande e voe com as setas ou arraste o mouse. Espaço faz a ação e Esc pausa.</p>
@@ -107,7 +107,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   <section class="rua">
     <div>
       <h2>Para jogar no celular</h2>
-      <div><h3>Android</h3><p>Funciona no Android 7 ou mais novo. Baixe o APK e abra o arquivo. O Android vai pedir para você permitir a instalação por esse navegador. Se preferir, jogue pelo Chrome.</p>
+      <div><h3>Android</h3><p>Funciona no Android 7 ou mais novo. Baixe o APK e abra o arquivo. O Android vai pedir para você permitir a instalação por esse navegador. O APK ainda é a versão anterior. Para a mais nova, jogue pelo Chrome.</p>
         <a class="baixar" href="https://github.com/madebyallanbahr/vitrine/releases/download/oficina-1.0.0/oficina-do-noel.apk">Baixar APK (110 MB)</a></div>
       <div><h3>iPhone</h3><p>Jogue pelo Safari. Para deixar o jogo na tela inicial, toque em Compartilhar e depois em Adicionar à Tela de Início.</p></div>
     </div>
@@ -127,7 +127,7 @@ $('jogar').addEventListener('click', (e) => {
   if (!matchMedia('(min-width: 861px)').matches || e.ctrlKey || e.metaKey || e.shiftKey) return;
   e.preventDefault();
   if ($('jogo')) return $('jogo').focus();
-  const frame = Object.assign(document.createElement('iframe'), { id: 'jogo', title: 'Oficina do Noel', src: $('jogar').href, allow: 'autoplay; fullscreen' });
+  const frame = Object.assign(document.createElement('iframe'), { id: 'jogo', title: "Pingo's Workshop", src: $('jogar').href, allow: 'autoplay; fullscreen' });
   $('vidro').append(frame);
   $('cenas').hidden = true;
   $('cheia').hidden = false;
